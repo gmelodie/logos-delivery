@@ -448,7 +448,7 @@
     },
     "libp2p": {
       "version": "1.15.2",
-      "vcsRevision": "ff8d51857b4b79a68468e7bcc27b2026cca02996",
+      "vcsRevision": "12e650c00ff7eb7ec7661b6050b8e5f7c7cc1bd5",
       "url": "https://github.com/vacp2p/nim-libp2p.git",
       "downloadMethod": "git",
       "dependencies": [
@@ -468,7 +468,7 @@
         "jwt"
       ],
       "checksums": {
-        "sha1": "fa2a7552c6ec860717b77ce34cf0b7afe4570234"
+        "sha1": "19d18a49a76342f1a32e79721583085f50b45597"
       }
     },
     "presto": {
